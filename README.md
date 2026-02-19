@@ -1,1 +1,1 @@
-# ojdad
+# Week 3 Seminar Activity
